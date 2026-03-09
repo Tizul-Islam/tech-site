@@ -1,0 +1,270 @@
+[
+    {
+        "id": "1",
+        "name": "ATK Crimson Edition Tempered Glass Mouse Pad",
+        "price": 5500,
+        "originalPrice": 6500,
+        "category": "Mousepad",
+        "brand": "ATK",
+        "status": "In Stock",
+        "images": [
+            "/images/mousepad1.avif",
+            "/images/mousepad2.avif",
+            "/images/mousepad3.avif"
+        ],
+        "description": "Premium glass mousepad for ultimate precision and durability.",
+        "specifications": {
+            "Type": "Glass",
+            "Dimensions": "500x400mm",
+            "Thickness": "3.5mm"
+        },
+        "features": [
+            "Tempered Glass Surface",
+            "Anti-Slip Base",
+            "Smooth Glide"
+        ],
+        "rating": 5,
+        "reviews": 12,
+        "discount": true,
+        "discountPercent": 15
+    },
+    {
+        "id": "2",
+        "name": "Darmoshark M3s Wireless Gaming Mouse",
+        "price": 4200,
+        "originalPrice": 4800,
+        "category": "Gaming Mouse",
+        "brand": "Darmoshark",
+        "status": "In Stock",
+        "images": [
+            "/images/mouse1.avif",
+            "/images/mouse2.avif",
+            "/images/mouse3.avif"
+        ],
+        "description": "Lightweight wireless gaming mouse with high-end sensor.",
+        "specifications": {
+            "Sensor": "PAW3395",
+            "Weight": "54g",
+            "Connectivity": "Wireless/Wired/Bluetooth"
+        },
+        "features": [
+            "Ultra-lightweight",
+            "Tri-mode Connectivity",
+            "TTC Gold Switches"
+        ],
+        "rating": 4.5,
+        "reviews": 25,
+        "discount": true,
+        "discountPercent": 12
+    },
+    {
+        "id": "3",
+        "name": "Keychron Q1 Pro Custom Mechanical Keyboard",
+        "price": 18500,
+        "originalPrice": 18500,
+        "category": "Keyboard",
+        "brand": "Keychron",
+        "status": "Pre-order",
+        "images": [
+            "/images/keyboard1.avif",
+            "/images/keyboard2.avif"
+        ],
+        "description": "A fully customizable 75% layout mechanical keyboard with QMK/VIA support.",
+        "specifications": {
+            "Layout": "75%",
+            "Switches": "K Pro Red",
+            "Material": "CNC Aluminum"
+        },
+        "features": [
+            "Hot-swappable",
+            "RGB Backlight",
+            "QMK/VIA Support"
+        ],
+        "rating": 5,
+        "reviews": 8,
+        "discount": false,
+        "discountPercent": 0
+    },
+    {
+        "id": "4",
+        "name": "Edifier R1280T Powered Bookshelf Speakers",
+        "price": 9500,
+        "originalPrice": 10500,
+        "category": "Audio",
+        "brand": "Edifier",
+        "status": "In Stock",
+        "images": [
+            "/images/speaker1.avif",
+            "/images/speaker2.avif"
+        ],
+        "description": "Classic bookshelf speakers with active sub.",
+        "specifications": {
+            "Power": "42W RMS",
+            "Connectivity": "Dual RCA Output"
+        },
+        "features": [
+            "Active Studio Monitor",
+            "Classic Wood Finish"
+        ],
+        "rating": 4.8,
+        "reviews": 45,
+        "discount": true,
+        "discountPercent": 10
+    },
+    {
+        "id": "5",
+        "name": "TP-Link Archer AX53 WiFi 6 Router",
+        "price": 5080,
+        "originalPrice": 7000,
+        "category": "Networking",
+        "brand": "TP-Link",
+        "status": "In Stock",
+        "images": [
+            "/images/router1.avif",
+            "/images/router2.avif"
+        ],
+        "description": "Gigabit WiFi 6 Router for fast and reliable connections.",
+        "specifications": {
+            "WiFi Range": "3 Bedroom Houses",
+            "Frequency": "2.4GHz / 5GHz"
+        },
+        "features": [
+            "Next-Gen Gigabit Wi-Fi 6 Speed",
+            "Connect More Devices"
+        ],
+        "rating": 4.7,
+        "reviews": 34,
+        "discount": true,
+        "discountPercent": 27
+    },
+    {
+        "id": "6",
+        "name": "AMD Ryzen 5 7600X Processor",
+        "price": 24500,
+        "originalPrice": 26000,
+        "category": "Processor",
+        "brand": "AMD",
+        "status": "In Stock",
+        "images": [
+            "/images/cpu1.avif",
+            "/images/cpu2.avif"
+        ],
+        "description": "High performance gaming processor.",
+        "specifications": {
+            "Cores": "6",
+            "Threads": "12",
+            "Base Clock": "4.7GHz"
+        },
+        "features": [
+            "Zen 4 Architecture",
+            "AM5 Socket"
+        ],
+        "rating": 4.9,
+        "reviews": 60,
+        "discount": true,
+        "discountPercent": 6
+    },
+    {
+        "id": "7",
+        "name": "ASUS Vivobook 15 X1502ZA Intel Core i3-1220P",
+        "price": 52000,
+        "originalPrice": 52000,
+        "category": "Laptop",
+        "brand": "ASUS",
+        "status": "In Stock",
+        "images": [
+            "https://images.unsplash.com/photo-1593640408182-31c70c8268f5"
+        ],
+        "description": "ASUS Vivobook 15 X1502ZA Intel Core i3-1220P 15.6 Inch FHD Display",
+        "specifications": {
+            "Processor": "Intel Core i3-1220P",
+            "RAM": "8GB DDR4",
+            "Storage": "512GB SSD"
+        },
+        "features": [
+            "15.6 Inch FHD Display",
+            "Intel Core i3 Processor"
+        ],
+        "rating": 4.5,
+        "reviews": 10,
+        "discount": false,
+        "discountPercent": 0
+    },
+    {
+        "id": "8",
+        "name": "Fantech NS10 Laptop Stand",
+        "price": 2250,
+        "originalPrice": 2400,
+        "category": "Laptop Accessories",
+        "brand": "Fantech",
+        "status": "In Stock",
+        "images": [
+            "https://images.unsplash.com/photo-1593640408182-31c70c8268f5"
+        ],
+        "description": "Fantech NS10 Foldable Laptop Stand",
+        "specifications": {
+            "Material": "Aluminum Alloy",
+            "Weight": "300g"
+        },
+        "features": [
+            "Ergonomic Design",
+            "Foldable and Portable"
+        ],
+        "rating": 4.8,
+        "reviews": 15,
+        "discount": true,
+        "discountPercent": 6
+    },
+    {
+        "id": "9",
+        "name": "AOC N141 Intel N100 12th Gen Laptop",
+        "price": 37000,
+        "originalPrice": 38500,
+        "category": "Laptop",
+        "brand": "AOC",
+        "status": "Sold Out",
+        "images": [
+            "https://images.unsplash.com/photo-1593640408182-31c70c8268f5"
+        ],
+        "description": "AOC N141 Intel N100 12th Gen Laptop",
+        "specifications": {
+            "Processor": "Intel N100",
+            "RAM": "8GB DDR4",
+            "Storage": "256GB SSD"
+        },
+        "features": [
+            "14 Inch Display",
+            "Lightweight"
+        ],
+        "rating": 4.0,
+        "reviews": 5,
+        "discount": true,
+        "discountPercent": 4
+    },
+    {
+        "id": "10",
+        "name": "ASUS ProArt P16 H7606WV Ryzen AI 9 HX 370 RTX 4060",
+        "price": 318000,
+        "originalPrice": 341000,
+        "category": "Laptop",
+        "brand": "ASUS",
+        "status": "Sold Out",
+        "images": [
+            "https://images.unsplash.com/photo-1593640408182-31c70c8268f5"
+        ],
+        "description": "ASUS ProArt P16 H7606WV Ryzen AI 9 HX 370 RTX 4060",
+        "specifications": {
+            "Processor": "Ryzen AI 9 HX 370",
+            "RAM": "32GB LPDDR5X",
+            "Graphics": "RTX 4060 8GB GDDR6"
+        },
+        "features": [
+            "16 Inch 4K OLED",
+            "Creator Laptop"
+        ],
+        "rating": 5.0,
+        "reviews": 2,
+        "discount": true,
+        "discountPercent": 7
+    }
+]
